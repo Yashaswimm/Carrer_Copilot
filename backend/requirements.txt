@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+google-generativeai
+pydantic
+crewai
+crewai-tools
+langchain-community # Keep this for other potential loaders/tools
+langchain-chroma
+langchain-google-genai # <-- Add this line
+tiktoken
+beautifulsoup4
+python-docx
+PyPDF2
